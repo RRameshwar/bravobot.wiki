@@ -3,3 +3,6 @@ We used gmapping to create a map, and followed [paul's instructions](https://sit
 
 ## Localization
 amcl package, should listen to a map topic and our odometry and give us a position
+When we create a map, we can use map_server to call the service static_map with the map we've collected.
+"rosrun map_server map_server mymap.yaml"
+On the AMCL side, we request the map from the static_map service. The service uses type nav_msgs/GetMap 
