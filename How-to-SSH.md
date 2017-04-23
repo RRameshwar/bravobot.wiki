@@ -7,3 +7,10 @@
 * If you want to open any visual windows on the odroid, run `ssh -Y root@(insert IP here)`
 * The password is 'odroid'
 * Type `ls ~/catkin_ws/src`.  If there is a `bravobot` repo there, it is our robot!
+
+# Debugging
+
+## Order matters!
+1. Disconnect the USB hub from the Odroid before powering on
+2. Power on Robot.  Turn on USB Hub and Odroid (they should still be disconnected)
+3. Odroid takes a while to boot up.  We've noticed that boot up takes a while.
