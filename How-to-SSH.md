@@ -13,4 +13,6 @@
 ## Order matters!
 1. Disconnect the USB hub from the Odroid before powering on
 2. Power on Robot.  Turn on USB Hub and Odroid (they should still be disconnected)
-3. Odroid takes a while to boot up.  We've noticed that boot up takes a while.
+3. Odroid takes a while to boot up.  We've noticed that boot up takes a while.  Once the low hum of the odroid stops, the fans stop spinning, that means that boot up has completed.
+4. Plugin the USB Hub (which has the Wifi Dongle plugged in) into the Odroid now.
+5. You should see a constant flashing of a blue light on the dongle. If you see that, you're good!  Follow the `nmap` and `ssh` procedures above.
