@@ -1,4 +1,4 @@
-![color_robolab_map](https://github.com/RRameshwar/bravobot/blob/dev-mapping/warmup/robolab_map_color.png)
+![color_robolab_map](https://github.com/RRameshwar/bravobot/blob/dev-mapping/warmup/maps/robolab_map_color.png)
 
 # Mapping the Second Floor of the Academic Center
 
