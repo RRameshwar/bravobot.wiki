@@ -1,17 +1,22 @@
-Code to be used to record in `bravobot/warmup/voices/ under the home directory:
+Code to be used to record in `bravobot/warmup/voices/` under the home directory:
 
 1. Navigate to the correct folder in `bravobot/warmup/voices` like so
 
 ```
-cd {your_place}/short
+cd catkin_ws/src/bravobot/warmup/voices/{your_place}/short
 ```
 for short wav files or
 ```
-cd {your_place}/long
+cd catkin_ws/src/bravobot/warmup/voices/{your_place}//long
 ```
 for long wav files.
 
-2. Record audio files (name them as {integer}.wav)
+2. Record audio files (name them as {integer}.wav).  _Make sure your recording volume is not set to 100% as this will produce noisy recordings_
 ```
 arecord -c 2 -f S16_LE -r 44100 -t wav 1.wav
+```
+
+3. Test the audio quality by playing them before uploading to drive
+```
+aplay 1.wav
 ```
