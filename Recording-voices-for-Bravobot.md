@@ -11,7 +11,7 @@ cd catkin_ws/src/bravobot/warmup/voices/{your_place}//long
 ```
 for long wav files.
 
-2. Record audio files (name them as {integer}.wav).  _Make sure your recording volume is not set to 100% as this will produce noisy recordings_
+2. Record audio files (name them as {integer}.wav).  __Make sure your recording volume is not set to 100% as this will produce noisy recordings__.
 ```
 arecord -c 2 -f S16_LE -r 44100 -t wav 1.wav
 ```
