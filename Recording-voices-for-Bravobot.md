@@ -1,13 +1,13 @@
-Code to be used to record in `bravobot/warmup/voices/` under the home directory:
+Code to be used to record in `bravobot/speaking/voices/` under the home directory:
 
-1. Navigate to the correct folder in `bravobot/warmup/voices` like so
+1. Navigate to the correct folder in `bravobot/speaking/voices` like so
 
 ```
-cd catkin_ws/src/bravobot/warmup/voices/{your_place}/short
+cd catkin_ws/src/bravobot/speaking/voices/{your_place}/short
 ```
 for short wav files or
 ```
-cd catkin_ws/src/bravobot/warmup/voices/{your_place}//long
+cd catkin_ws/src/bravobot/speaking/voices/{your_place}//long
 ```
 for long wav files.
 
