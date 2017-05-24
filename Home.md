@@ -8,3 +8,5 @@ Bravobot was created by Ashiq Ali, Rocco Diverdi, Ryan Louie, Raagini Rameschwar
 ![team_photo](https://github.com/RRameshwar/bravobot/blob/documentation/2017-05-04%2009.17.41.jpg)
 
 From left to right: Ryan, Raagini, Bravobot, Lydia, Ashiq, and Rocco
+
+[CLICK HERE TO WATCH BRAVOBOT GIVING A TOUR](https://www.youtube.com/watch?v=hdP1pSl6HGE&index=7&list=PLJM0FO8qEb3yaBDRWMyN03t40DqHhpQSw)
